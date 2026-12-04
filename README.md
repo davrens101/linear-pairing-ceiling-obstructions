@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24410350>
-
 # Method obstructions to linear-in-frequency pairing ceilings in electron-phonon models
+
+Inspect explicit examples that show why several methods do not establish a linear-in-frequency pairing ceiling.
+
+**Preprint, sole author: Davis Rens.**
+
+[Replay and dependencies](#replay)
+
 Research record: [Method obstructions to linear-in-frequency pairing ceilings in electron-phonon models](https://doi.org/10.5281/zenodo.24410350).
 
 Davis Rens  
@@ -85,3 +86,7 @@ The independent review of the version 3 text returned `PASS-WITH-MINOR-FIXES` (0
 ## Rights
 
 The manuscript text and bibliography in `paper/` are distributed under CC-BY-4.0 through the paper record. The replay code, records and other software materials in this repository are distributed under Apache-2.0. The paper's license does not change the software license.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
