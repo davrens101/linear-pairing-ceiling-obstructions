@@ -1,12 +1,12 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/linear-pairing-ceiling-obstructions; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24410350>
 
 # Method obstructions to linear-in-frequency pairing ceilings in electron-phonon models
-Research record: [Method obstructions to linear-in-frequency pairing ceilings in electron-phonon models](https://supermatics.io/research/linear-pairing-ceiling-obstructions).
+Research record: [Method obstructions to linear-in-frequency pairing ceilings in electron-phonon models](https://doi.org/10.5281/zenodo.24410350).
 
 Davis Rens  
-SuperMatics Inc.  
+SuperMatics (acquired 2026)  
 [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)  
 Version 1.2.0
 
@@ -14,7 +14,7 @@ Paper DOI: <https://doi.org/10.5281/zenodo.24410350>
 Replay supplement DOI: <https://doi.org/10.5281/zenodo.24410349>  
 Version 1.1.0: <https://doi.org/10.5281/zenodo.24409383> (paper), <https://doi.org/10.5281/zenodo.24409388> (supplement)  
 Version 1.0.0: <https://doi.org/10.5281/zenodo.24408871> (paper), <https://doi.org/10.5281/zenodo.24408875> (supplement)  
-Source: <https://github.com/SuperMatics-Inc/linear-pairing-ceiling-obstructions>
+Source: <https://github.com/davrens101/linear-pairing-ceiling-obstructions>
 
 This repository accompanies the preprint *Method obstructions to linear-in-frequency pairing ceilings in electron-phonon models: integrated cumulants, positive determinants, and the vanishing effective attraction*. The manuscript source and bibliography are in `paper/`. The statement-to-source map is `CLAIMS.md`, and the build record is `BUILD.md`. The proof and replay records are grouped in `records/` as `static-mode`, `annealed-static`, `linear-fresh`, `puressh` and `uniform-ssh`, matching the obstruction groups and the surviving ceilings of the paper. `MANIFEST.sha256` pins every file in this repository except itself. `ADMITTED.sha256` records the accepted bytes of the shipped files.
 

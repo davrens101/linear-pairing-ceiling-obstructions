@@ -7,18 +7,18 @@ license: Apache-2.0
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
 doi: 10.5281/zenodo.24410349
-url: https://supermatics.io/research/linear-pairing-ceiling-obstructions
-repository-code: 'https://github.com/SuperMatics-Inc/linear-pairing-ceiling-obstructions'
+url: https://doi.org/10.5281/zenodo.24410350
+repository-code: 'https://github.com/davrens101/linear-pairing-ceiling-obstructions'
 preferred-citation:
   type: article
   title: 'Method obstructions to linear-in-frequency pairing ceilings in electron-phonon models: integrated cumulants, positive determinants, and the vanishing effective attraction'
   authors:
     - family-names: Rens
       given-names: Davis
-      affiliation: SuperMatics Inc.
+      affiliation: SuperMatics (acquired 2026)
       orcid: 'https://orcid.org/0000-0001-5839-5197'
   doi: 10.5281/zenodo.24410350
   year: 2026
